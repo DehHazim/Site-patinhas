@@ -1,6 +1,8 @@
 import dogsImg from '../../public/about-1.png'
 import catsImg from '../../public/about-2.png'
 import Image from 'next/image'
+import { Check } from "lucide-react";
+import { WhatsappLogoIcon } from '@phosphor-icons/react/dist/ssr';
 
 export function About() {
 
@@ -20,7 +22,7 @@ export function About() {
                 />
             </div>
 
-            <div className='absolute w-40 h-40 right-4 -bottom-8 border-4 rounded-lg overflow-hidden'>
+            <div className='absolute w-40 h-40 right-4 -bottom-8 border-4 rounded-lg overflow-hidden border-white'>
                 <Image 
                     src={catsImg}
                     alt='foto de um gato laranja'
@@ -29,6 +31,35 @@ export function About() {
                     priority
                 />
             </div>
+
+            </div>
+
+             <div className='space-y-6'>
+                <h2 className='text-4xl font-bold'>Sobre</h2>
+
+                <p>"Chegará o dia em que o homem conhecerá o íntimo dos animais, neste dia um crime contra um animal será considerado um crime contra a própria humanidade", Leonardo da Vinci</p>
+
+                <ul className='space-y-4'>
+                    <li className='flex items-center gap-2'>
+                        <Check className="text-red-500 w-5 h-5" />
+                        Aberto desde 2006
+                    </li>
+                    <li className='flex items-center gap-2'>
+                        <Check className="text-red-500 w-5 h-5" />
+                        Equipe com mais de 10 veterinários
+                    </li>
+                    <li className='flex items-center gap-2'>
+                        <Check className="text-red-500 w-5 h-5" />
+                        Qualidade é nossa prioridade
+                    </li>
+
+                </ul>
+
+                <a href="a" className='bg-red-500 text-white flex-items-center justify-center w-fit gap-2 px-2 py-2 rounded-md'>
+                    <WhatsappLogoIcon className='w-5 h-5 text-white'/>
+                    Contato via Whatsapp
+                </a>
+
             </div>
 
            </div>
