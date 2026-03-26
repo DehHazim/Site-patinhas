@@ -1,7 +1,7 @@
 import dogsImg from '../../public/about-1.png'
 import catsImg from '../../public/about-2.png'
 import Image from 'next/image'
-import { Check } from "lucide-react";
+import { Check, MapPin } from "lucide-react";
 import { WhatsappLogoIcon } from '@phosphor-icons/react/dist/ssr';
 
 export function About() {
@@ -9,9 +9,11 @@ export function About() {
     return(
         <section className="bg-amber-100 py-16">
            
-           <div className="container mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+           <div className="container px-4 mx-auto">
+
+            <div className='grid grid-cols-1 lg:grid-cols-2 gap-12 items-center'>
             <div className='relative'>
-            <div className='relative w-full h-[500px] rounded-3xl overflow-hidden'>
+                <div className='relative w-full h-[500px] rounded-3xl overflow-hidden'>
                 <Image 
                     src={dogsImg}
                     alt='foto de um gato e um cachorro'
@@ -20,9 +22,9 @@ export function About() {
                     className='object-cover hover:scale-110 duration-300'
                     priority
                 />
-            </div>
+                </div>
 
-            <div className='absolute w-40 h-40 right-4 -bottom-8 border-4 rounded-lg overflow-hidden border-white'>
+                 <div className='absolute w-40 h-40 right-4 -bottom-8 border-4 rounded-lg overflow-hidden border-white'>
                 <Image 
                     src={catsImg}
                     alt='foto de um gato laranja'
@@ -30,11 +32,12 @@ export function About() {
                     quality={100}
                     priority
                 />
-            </div>
+
+                </div>
 
             </div>
 
-             <div className='space-y-6'>
+                <div className='space-y-6 mt-10'>
                 <h2 className='text-4xl font-bold'>Sobre</h2>
 
                 <p>"Chegará o dia em que o homem conhecerá o íntimo dos animais, neste dia um crime contra um animal será considerado um crime contra a própria humanidade", Leonardo da Vinci</p>
@@ -55,14 +58,22 @@ export function About() {
 
                 </ul>
 
-                <a href="a" className='bg-red-500 text-white flex-items-center justify-center w-fit gap-2 px-2 py-2 rounded-md'>
+                <div className='flex gap-2'>
+                    <a href="a" className='bg-red-500 text-white flex items-center justify-center w-fit gap-2 px-4 py-2 rounded-md'>
                     <WhatsappLogoIcon className='w-5 h-5 text-white'/>
                     Contato via Whatsapp
-                </a>
+                    </a>
+
+                    <a href="a" className='flex items-center justify-center w-fit gap-2 px-4 py-2 rounded-md'>
+                    <MapPin className='w-5 h-5 text-black'/>
+                    Endereço da Loja
+                    </a>
+                </div>
+                </div>
+            </div>
+             
 
             </div>
-
-           </div>
         </section>
     )
 
